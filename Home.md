@@ -3,4 +3,4 @@ Welcome to the test wiki!
 
 aa
 
-[link](http://github.com\\@www.naver.com)
+![link](http://github.com\\@www.naver.com)
